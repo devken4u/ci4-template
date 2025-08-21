@@ -1,0 +1,19 @@
+Child View
+
+<?= $this->extend('layouts/main') ?> [This is required]
+
+<?= $this->section('title') ?>
+Title here
+<?= $this->endSection() ?>
+
+<?= $this->section('styles') ?>
+links here
+<?= $this->endSection() ?>
+
+<?= $this->section('scripts') ?>
+scripts here
+<?= $this->endSection() ?>
+
+<?= $this->section('content') ?>
+content here
+<?= $this->endSection() ?>
