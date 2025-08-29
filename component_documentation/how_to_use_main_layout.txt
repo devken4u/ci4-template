@@ -1,13 +1,18 @@
-Child View
+# Child View
 
-<?= $this->extend('layouts/main') ?> [This is required]
+```php
+<?= $this->extend('layouts/main') ?> <!-- This is required -->
 
 <?= $this->section('title') ?>
 Title here
 <?= $this->endSection() ?>
 
-<?= $this->section('styles') ?>
+<?= $this->section('links') ?>
 links here
+<?= $this->endSection() ?>
+
+<?= $this->section('style') ?>
+style here
 <?= $this->endSection() ?>
 
 <?= $this->section('scripts') ?>
